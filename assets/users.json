@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "email": "admin@example.com",
+      "password": "admin",
+      "is_active": true,
+      "expires_at": "2025-12-03T15:19:00"
+    }
+  ]
+}

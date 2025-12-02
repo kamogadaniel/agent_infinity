@@ -1,0 +1,22 @@
+name: infinity_access
+description: A minimal Flutter app for Infinity Access (VPN server list and WireGuard config)
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  google_fonts: ^5.0.0
+  shared_preferences: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/users.json
